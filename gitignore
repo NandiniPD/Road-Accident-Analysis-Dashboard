@@ -1,0 +1,24 @@
+# Power BI temporary and cache files
+.cache/
+.temp/
+*.tmp
+*.log
+
+# Excel temporary/lock files
+~$*.xlsx
+~$*.xls
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python (if used for supporting scripts)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
